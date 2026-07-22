@@ -16,4 +16,4 @@ see how it all fits together.
 4. Open a pull request for review
 
 Contributions that improve clarity or fix small issues are always
-welcome, no mater how minor.
+welcome, no matter how minor.
